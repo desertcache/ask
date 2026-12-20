@@ -5,7 +5,7 @@
       "type": "same",
       "turns": [
         { "q": "what's the copilot he built", "expect": ["copilot"] },
-        { "q": "how many other systems does it pull from", "expect": ["copilot"], "says": "half a dozen internal systems" }
+        { "q": "how many other systems does it pull from", "expect": ["copilot"], "says": "many internal systems" }
       ]
     },
     {

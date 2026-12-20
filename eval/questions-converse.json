@@ -5,7 +5,7 @@
       "type": "same",
       "turns": [
         { "q": "whats the copilot he built", "expect": ["copilot"] },
-        { "q": "how many systems does it pull from?", "expect": ["copilot"], "says": "half a dozen internal systems" }
+        { "q": "how many systems does it pull from?", "expect": ["copilot"], "says": "many internal systems" }
       ]
     },
     {
@@ -33,7 +33,7 @@
       "type": "same",
       "turns": [
         { "q": "tell me about the support chatbot he rebuilt", "expect": ["chatbot"] },
-        { "q": "has anyone else picked that up?", "expect": ["chatbot"], "says": "other agents now reuse the template" }
+        { "q": "has anyone else picked that up?", "expect": ["chatbot"], "says": "other agents reuse the template" }
       ]
     },
     {

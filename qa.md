@@ -17,7 +17,7 @@ answer points on the portfolio. Edit this file, then run `npm run build` to rege
 **Asks like:** Who is Sam? · Who is this? · Tell me about him · What does Sam do? · Give me the short version · Who is Sam Bates? · Introduce Sam · Summarize Sam in a sentence · What's Sam's story? · Overview of Sam
 **Answer:** Sam Bates is an AI Solutions Manager at DoorDash, based in Phoenix. He builds production AI for operations teams, leads the people who run it, and teaches organizations to adopt it.
 **Detail:**
-He built an AI support copilot that an outsourced support team now works live cases in, and he has trained 800+ people to put AI to work, counting adoption rather than attendance. He merged 300+ pull requests in 2026, every one of them built with AI coding agents.
+He built an AI support copilot that an outsourced support team now works live cases in, and he teaches AI workshops of 70 to 100+ people at a time, counting adoption rather than attendance. He merged 300+ pull requests in 2026, most of them built with AI coding agents.
 Before tech, he came up through operations and emergency medicine, where he led a 12-person crisis-response team as a volunteer EMT.
 **Next:** career-path, copilot
 **Link:** #top
@@ -88,7 +88,7 @@ His side projects live on this site: a walkable starship, an arcade where you ca
 **Asks like:** Can he code? · Is he technical? · Does he write code himself? · Is he hands-on? · Does he actually build things? · Is he a programmer? · Software development skills · Does he write production code? · Coding ability · Developer?
 **Answer:** Yes. He writes production code: full-stack TypeScript apps, an AI copilot, and production Go in DoorDash's backend monorepo.
 **Detail:**
-He merged 300+ pull requests in 2026, every one of them built with AI coding agents, and reviewed 324 from 36 authors. He works in TypeScript, JavaScript, Go, Python and SQL.
+He merged 300+ pull requests in 2026, most of them built with AI coding agents, and reviewed 379 from 37 people. He works in TypeScript, JavaScript, Go, Python and SQL.
 **Next:** tech-stack, github
 **Link:** #about
 
@@ -96,7 +96,7 @@ He merged 300+ pull requests in 2026, every one of them built with AI coding age
 **Asks like:** Is he an engineer or a manager? · Is he a builder or a people manager? · Does he still code as a manager? · PM or engineer? · Individual contributor or manager? · IC? · Technical manager · Player-coach · Does he do code review?
 **Answer:** Both. His title is manager, and he still ships code.
 **Detail:**
-He merged 300+ of his own pull requests in 2026 and reviewed 324 from 36 authors. He's also the consultative partner and primary PR approver for 5 builders, and he took the org's first outsourced support team live inside the AI workspace he built.
+He merged 300+ of his own pull requests in 2026 and reviewed 379 from 37 people. He's also the consultative partner and primary PR approver for 5 builders, and he took the org's first outsourced support team live inside the AI workspace he built.
 **Next:** leadership, can-he-code
 **Link:** #about
 
@@ -116,7 +116,7 @@ He merged 300+ of his own pull requests in 2026 and reviewed 324 from 36 authors
 **Answer:** He ships production AI and gets people to actually use it.
 **Detail:**
 He built an AI copilot grounded in the support playbook, with cited sources, that an outsourced team now uses on live cases. He also rebuilt a production support chatbot so agents act on its answers instead of abandoning them.
-He has trained 800+ people to put AI to work, and Anthropic's Claude Code team recognized him as one of Claude Code's top users.
+He teaches AI workshops of 70 to 100+ people at a time, and Anthropic's Claude Code team recognized him as one of Claude Code's top users.
 **Next:** copilot, ai-quality
 **Link:** #featured
 
@@ -176,7 +176,7 @@ He built the org's first cost-per-task model on live warehouse data, and a workf
 **Asks like:** What's his best work? · What's the featured project? · Tell me about the AI copilot · What's he most proud of? · Flagship project · Support copilot · Most impressive work · Featured work
 **Answer:** An AI copilot for support agents who diagnose point-of-sale integration cases, answering from the same playbook they are graded on.
 **Detail:**
-It went from first prototype to internal pilot in 4 weeks. One workspace gathers a case's context from half a dozen internal systems, so agents stop hopping between tools.
+It went from first prototype to internal pilot in 4 weeks. One workspace gathers a case's context from many internal systems, so agents stop hopping between tools.
 The copilot fetches live data with its own tools, an outsourced team took over a queue's full web volume inside it, and usage grew well past the pre-pilot baseline.
 **Next:** rollout, rag
 **Link:** work/ai-copilot-rollout.html
@@ -192,7 +192,7 @@ Training is generated from one source module, with a verifier that checks every 
 
 ### 21. enablement
 **Asks like:** Tell me about the AI training · How many people has he trained? · Workshops? · AI enablement? · Teaching? · Training program · Teaching AI · How many people trained · Sessions · Upskilling
-**Answer:** 800+ people trained to put AI to work, with adoption counted instead of attendance.
+**Answer:** AI workshops of 70 to 100+ people at a time, with adoption counted instead of attendance.
 **Detail:**
 It started as a workshop for senior leaders at a leadership summit, built on a reusable four-step framework, and it won a Merchant Services Excellence Award. It grew into an org-wide series of 70 to 100+ people a session, each ending with something people keep using: a skill, a template or a shared team setup.
 When access turned out to be the real blocker, he split one session into four parts and started with five words: repository, branch, commit, pull request, merge. He also wrote the org's AI builder playbook.
@@ -218,10 +218,10 @@ He fixed the driver-level bugs teams lose weeks to: a browser-auth race that ope
 
 ### 24. workforce-platform
 **Asks like:** What's the workforce platform? · Staffing tool? · Dashboards? · Erlang C? · Staffing · Service levels · SLA · Outsourced vendors
-**Answer:** One real-time view of queues, service levels and staffing across outsourced vendors, replacing a legacy SaaS tool.
+**Answer:** One real-time view of queues, service levels and staffing across outsourced vendors.
 **Detail:**
 It runs on live Snowflake data with Erlang C staffing math, and an operations lead outside the team validated the numbers against the legacy system.
-A column-by-column parity check once caught a "fresher" table that would have silently pushed a metric to 100%, so it now runs before any table swap. It has shipped on a weekly release cadence through 2026.
+A column-by-column parity check once caught a "fresher" table that would have silently pushed a metric to 100%, so it now runs before any table swap.
 **Next:** mapping-engine, data
 **Link:** #work
 
@@ -229,7 +229,7 @@ A column-by-column parity check once caught a "fresher" table that would have si
 **Asks like:** Tell me about the chatbot · Prompt engineering? · How did he fix adoption? · AI agent he built? · Support bot · Answer format · Wall of text · Prompt redesign · Agent adoption
 **Answer:** He was tech lead on a production AI agent for merchant support specialists, and it had an adoption problem: "wall of text, then abandon."
 **Detail:**
-He rebuilt the prompt around six fixed sections that lead with what to do next. Answers shrank to a fraction of their old length with accuracy held, it led adoption among the internal AI agents, and other agents now reuse the template.
+He rebuilt the prompt around six fixed sections that lead with what to do next. The format keeps answers to a fraction of their old length by design, he tested it with a live support team, and other agents reuse the template.
 **Next:** ai-quality, copilot
 **Link:** #work
 
@@ -432,7 +432,7 @@ The contour map up top and the mountains above the footer are real: Camelback an
 **Answer:** If you only have a few minutes, see these three, in this order.
 **Highlights:**
 - The AI copilot he built, and the outsourced support team he took live on it. It's the featured program, right below the intro.
-- His AI enablement program: 800+ people trained to put AI to work, with adoption counted instead of attendance.
+- His AI enablement program: AI workshops of 70 to 100+ people at a time, with adoption counted instead of attendance.
 - This box: a model of about 4 MB that answers without generating anything. The Lab has its write-up.
 **Next:** copilot, enablement
 **Link:** #featured
