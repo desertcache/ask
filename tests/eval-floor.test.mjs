@@ -67,9 +67,14 @@ for (const [file, floor] of Object.entries(BRAIN_FLOORS)) {
 // Pac-Man, so the bank no longer says it went live in a day (v1) or kept its overflow bug (v2). One
 // follow-up in each set asked for exactly that line, so those two follow-up floors are one lower
 // (12 to 11, 19 to 18). Nothing else moved.
+// 2026-12-20: the bank follows the portfolio and the CV refreshed the same day. The copilot no longer counts its
+// systems ("many internal systems"; the two follow-ups that quote that line look for the new words and still land),
+// and the chatbot no longer says it led adoption: v1 and v2 each ask "has anyone else picked that up?" after it,
+// which leaned on that line and now goes to the quality answer. So the v1 and v2 follow-up floors and their
+// one-line floors are one lower (follow-ups 11 to 10 and 18 to 17, one line 5 to 4 and 8 to 7). Nothing else moved.
 const CONVERSE_FLOORS = {
-  'eval/questions-converse.json': { followups: 11, sameLine: 5, two: 10, singles: 8, typos: 17, declined: 3, maxSplit: 0 },
-  'eval/questions-converse-v2.json': { followups: 18, sameLine: 8, two: 13, singles: 6, typos: 16, declined: 3, maxSplit: 0 },
+  'eval/questions-converse.json': { followups: 10, sameLine: 4, two: 10, singles: 8, typos: 17, declined: 3, maxSplit: 0 },
+  'eval/questions-converse-v2.json': { followups: 17, sameLine: 7, two: 13, singles: 6, typos: 16, declined: 3, maxSplit: 0 },
   'eval/questions-converse-v3.json': { followups: 10, sameLine: 5, two: 10, singles: 6, typos: 16, declined: 4, maxSplit: 1 },
 };
 for (const [file, { maxSplit, ...floor }] of Object.entries(CONVERSE_FLOORS)) {
