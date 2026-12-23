@@ -576,7 +576,7 @@
    "answer": "One real-time view of queues, service levels and staffing across outsourced vendors.",
    "points": [],
    "detail": [
-    "It runs on live Snowflake data with Erlang C staffing math, and an operations lead outside the team validated the numbers against the legacy system.",
+    "It runs on live Snowflake data with Erlang C staffing math, and has been used by workforce and vendor-operations teams.",
     "A column-by-column parity check once caught a \"fresher\" table that would have silently pushed a metric to 100%, so it now runs before any table swap."
    ],
    "next": [

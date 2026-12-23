@@ -26,7 +26,7 @@
       "type": "same",
       "turns": [
         { "q": "what's the workforce platform?", "expect": ["workforce-platform"] },
-        { "q": "who checked its numbers", "expect": ["workforce-platform"], "says": "operations lead outside the team" }
+        { "q": "who checked its numbers", "expect": ["workforce-platform"], "says": "column-by-column parity check" }
       ]
     },
     {

@@ -72,6 +72,8 @@ for (const [file, floor] of Object.entries(BRAIN_FLOORS)) {
 // and the chatbot no longer says it led adoption: v1 and v2 each ask "has anyone else picked that up?" after it,
 // which leaned on that line and now goes to the quality answer. So the v1 and v2 follow-up floors and their
 // one-line floors are one lower (follow-ups 11 to 10 and 18 to 17, one line 5 to 4 and 8 to 7). Nothing else moved.
+// 2026-12-23: the workforce answer now says who used the platform. v3 asks "who checked its numbers" after it, and looks for the
+// column-by-column parity check, which is what the box answers. No floor moved.
 const CONVERSE_FLOORS = {
   'eval/questions-converse.json': { followups: 10, sameLine: 4, two: 10, singles: 8, typos: 17, declined: 3, maxSplit: 0 },
   'eval/questions-converse-v2.json': { followups: 17, sameLine: 7, two: 13, singles: 6, typos: 16, declined: 3, maxSplit: 0 },
