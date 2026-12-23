@@ -17,7 +17,7 @@
    "answer": "Sam Bates is an AI Solutions Manager at DoorDash, based in Phoenix. He builds production AI for operations teams, leads the people who run it, and teaches organizations to adopt it.",
    "points": [],
    "detail": [
-    "He built an AI support copilot that an outsourced support team now works live cases in, and he teaches AI workshops of 70 to 100+ people at a time, counting adoption rather than attendance. He merged 300+ pull requests in 2026, most of them built with AI coding agents.",
+    "He built an AI support copilot that an outsourced support team now works live cases in, and he teaches AI workshops of 70 to 100+ people at a time, counting adoption rather than attendance. He merged 360 pull requests across 16 repositories in 2026, most of them built with AI coding agents.",
     "Before tech, he came up through operations and emergency medicine, where he led a 12-person crisis-response team as a volunteer EMT."
    ],
    "next": [
@@ -209,12 +209,13 @@
     "Software development skills",
     "Does he write production code?",
     "Coding ability",
-    "Developer?"
+    "Developer?",
+    "How many pull requests has he merged?"
    ],
    "answer": "Yes. He writes production code: full-stack TypeScript apps, an AI copilot, and production Go in DoorDash's backend monorepo.",
    "points": [],
    "detail": [
-    "He merged 300+ pull requests in 2026, most of them built with AI coding agents, and reviewed 379 from 37 people. He works in TypeScript, JavaScript, Go, Python and SQL."
+    "He merged 360 pull requests across 16 repositories in 2026, most of them built with AI coding agents, and reviewed 379 from 37 people. He works in TypeScript, JavaScript, Go, Python and SQL."
    ],
    "next": [
     "tech-stack",
@@ -238,7 +239,7 @@
    "answer": "Both. His title is manager, and he still ships code.",
    "points": [],
    "detail": [
-    "He merged 300+ of his own pull requests in 2026 and reviewed 379 from 37 people. He's also the consultative partner and primary PR approver for 5 builders, and he took the org's first outsourced support team live inside the AI workspace he built."
+    "He merged 360 of his own pull requests in 2026 and reviewed 379 from 37 people. He's also the consultative partner and primary PR approver for 5 builders, and he took the org's first outsourced support team live inside the AI workspace he built."
    ],
    "next": [
     "leadership",
@@ -343,10 +344,35 @@
     "Work he repeats becomes a skill, hooks handle what nobody should have to remember, and a mistake that shows up three times becomes a written rule. The core is open source as agent-os."
    ],
    "next": [
-    "power-user",
-    "mcp"
+    "keeping-track",
+    "power-user"
    ],
    "link": "#build"
+  },
+  {
+   "id": "keeping-track",
+   "asks": [
+    "How does he keep track of twenty AI sessions?",
+    "How does he manage so many agents at once?",
+    "Who watches the agents?",
+    "Running AI sessions in parallel",
+    "Coordinating AI agents",
+    "Agent orchestration",
+    "Multi-agent coordination",
+    "The session that watches the others"
+   ],
+   "answer": "By December 2026 he had about twenty AI coding sessions going, so he built one more whose whole job is to keep track of the others.",
+   "points": [],
+   "detail": [
+    "It reads the others' reports, checks the live state for itself, and brings him decisions with a number on each. He answers by number, and it passes the answer along.",
+    "It can't act for him: a hook stops it from sending, posting, merging or pushing, and he tested that in pairs: the coordinator gets stopped where a working session goes through. It isn't airtight, and he says so: a script can still get past it.",
+    "He knows it saves the clicking. Whether it makes his decisions better, he hasn't measured."
+   ],
+   "next": [
+    "claude-code",
+    "mcp"
+   ],
+   "link": "work/keeping-track.html"
   },
   {
    "id": "power-user",
@@ -505,11 +531,34 @@
    "points": [],
    "detail": [
     "It started as a workshop for senior leaders at a leadership summit, built on a reusable four-step framework, and it won a Merchant Services Excellence Award. It grew into an org-wide series of 70 to 100+ people a session, each ending with something people keep using: a skill, a template or a shared team setup.",
-    "When access turned out to be the real blocker, he split one session into four parts and started with five words: repository, branch, commit, pull request, merge. He also wrote the org's AI builder playbook."
+    "When access turned out to be the real blocker, he split one session into four parts and started with five words: repository, branch, commit, pull request, merge. He also wrote the org's AI builder playbook, and in April 2026 DoorDash sent him to Mexico City to teach AI in person."
    ],
    "next": [
-    "non-technical",
-    "measurement"
+    "mexico-city",
+    "non-technical"
+   ],
+   "link": "work/ai-adoption-program.html"
+  },
+  {
+   "id": "mexico-city",
+   "asks": [
+    "Did he teach AI in Mexico City?",
+    "The workshop in Mexico City",
+    "Has he taught in another country?",
+    "Has he worked internationally?",
+    "Did DoorDash send him anywhere to teach?",
+    "Teaching abroad",
+    "Does he travel to train teams?"
+   ],
+   "answer": "In April 2026, DoorDash sent him to Mexico City to teach AI to the team there.",
+   "points": [],
+   "detail": [
+    "He and a teammate ran a workshop for directors and managers. They talked for five minutes, then everyone spent the next fifty building an AI assistant of their own, and they finished by showing each other what they had made.",
+    "The day after, he and a colleague sat down with the leaders there to talk about where AI in their work was heading."
+   ],
+   "next": [
+    "enablement",
+    "non-technical"
    ],
    "link": "work/ai-adoption-program.html"
   },
@@ -550,13 +599,13 @@
     "React and Snowflake app",
     "Package owner"
    ],
-   "answer": "He turned a multi-day spreadsheet workflow into a real-time product on React, Fastify and Snowflake, and he's its declared package owner.",
+   "answer": "He turned a multi-day spreadsheet workflow into a real-time product on React, Fastify and Snowflake, and was its declared package owner.",
    "points": [],
    "detail": [
-    "He fixed the driver-level bugs teams lose weeks to: a browser-auth race that opened multiple tabs, a callback that silently dropped the warehouse connection, and a silent row cap. It now lives inside the broader workforce platform."
+    "He fixed the driver-level bugs teams lose weeks to: a browser-auth race that opened multiple tabs, a callback that silently dropped the warehouse connection, and a silent row cap. It ran in production inside the broader workforce platform. In October 2026 another team took the problem on, so he parked it."
    ],
    "next": [
-    "workforce-platform",
+    "twelve-tools",
     "hardest-problem"
    ],
    "link": "#work"
@@ -576,12 +625,12 @@
    "answer": "One real-time view of queues, service levels and staffing across outsourced vendors.",
    "points": [],
    "detail": [
-    "It runs on live Snowflake data with Erlang C staffing math, and has been used by workforce and vendor-operations teams.",
+    "It runs on live Snowflake data with Erlang C staffing math, and has been used by workforce and vendor-operations teams. By late 2026 the need had moved, so he's winding it down.",
     "A column-by-column parity check once caught a \"fresher\" table that would have silently pushed a metric to 100%, so it now runs before any table swap."
    ],
    "next": [
-    "mapping-engine",
-    "data"
+    "twelve-tools",
+    "mapping-engine"
    ],
    "link": "#work"
   },
@@ -618,19 +667,47 @@
     "Cost per task",
     "Support costs",
     "Finance",
-    "Business modeling"
+    "Business modeling",
+    "What happened to the cost model?",
+    "Who has the cost model now?"
    ],
    "answer": "The org's first model of what a unit of support work costs, in-house and at vendors, so automation gets judged against real money.",
    "points": [],
    "detail": [
-    "It's built on live warehouse data, with a lineage tab that shows the exact query and a worked example, and it was validated with the senior director before becoming a dashboard with a weekly refresh.",
-    "The inputs are compensation data, so only pre-aggregated figures leave the warehouse, small groups are suppressed, and each refresh has to reconcile before it publishes."
+    "It was built on live warehouse data, with a lineage tab that shows the exact query and a worked example, and it was validated with the senior director before becoming a dashboard with a weekly refresh. It was signed off, used as the interim forecasting model, then handed to the finance team.",
+    "The inputs are compensation data, so only pre-aggregated figures leave the warehouse, small groups are suppressed, and each refresh had to reconcile before it was published."
    ],
    "next": [
-    "data",
-    "api-migration"
+    "three-numbers",
+    "data"
    ],
    "link": "#work"
+  },
+  {
+   "id": "twelve-tools",
+   "asks": [
+    "What tools has he built?",
+    "How many tools did he build in 2026?",
+    "Everything he built at DoorDash",
+    "Which of his tools are still running?",
+    "Which tools did he hand off?",
+    "Which tools did he retire?",
+    "What is he winding down?",
+    "The full list of his tools"
+   ],
+   "answer": "Twelve internal tools he built were live at DoorDash in 2026. Eight are still running, he's handed two off, and he's winding down the other two because the need moved.",
+   "points": [
+    "Running: the case workspace, its copilot, playbook search, a playbook loader for another team's AI agent, a training-content finder in a pilot, and pilot scorekeeping, plus a first responder for a support channel and a morning exceptions report, each built with a teammate.",
+    "Handed off: guide publishing, and the cost model, which went to the finance team.",
+    "Winding down: the workforce dashboard, and account mapping, which another team took on.",
+    "He writes the spec and the checks, AI agents draft most of the code, and he tests it, releases it and runs it."
+   ],
+   "detail": [],
+   "next": [
+    "copilot",
+    "cost-model"
+   ],
+   "link": "work/twelve-tools.html"
   },
   {
    "id": "screenshots",
@@ -647,7 +724,7 @@
    "answer": "His DoorDash work is internal, so the site shows it as schematics and case studies instead of screenshots.",
    "points": [],
    "detail": [
-    "Two public write-ups go deeper: the AI copilot rollout and the AI adoption program. For things you can open yourself, try the Lab demos and his GitHub."
+    "Five public write-ups go deeper: the AI copilot rollout, the AI adoption program, the twelve tools he had live in 2026, three numbers he took back, and the session that keeps track of his other AI sessions. For things you can open yourself, try the Lab demos and his GitHub."
    ],
    "next": [
     "copilot",
@@ -818,10 +895,34 @@
    ],
    "detail": [],
    "next": [
-    "ai-quality",
-    "enablement"
+    "three-numbers",
+    "ai-quality"
    ],
    "link": "work/ai-adoption-program.html"
+  },
+  {
+   "id": "three-numbers",
+   "asks": [
+    "Has he ever had to take a number back?",
+    "What does he do when a metric turns out wrong?",
+    "Does he own his mistakes?",
+    "A mistake he made",
+    "A time his data was wrong",
+    "Correcting a report"
+   ],
+   "answer": "Three times in late 2026 the measurement was the thing that was broken, and people were already using the number. He took all three back.",
+   "points": [
+    "A cost dashboard's climb was partly his own doing: he'd priced the same list of people every week while people joined and left. Part of it was real, and he said so.",
+    "A quality check posted a great score because it had read only a slice of the week. He fixed it and posted the lower one.",
+    "A rule meant to send doubtful cases to a person had never fired in any case he checked. It took two fixes, and the pass rate dropped.",
+    "Now every check gets a case that should fail, and a correction goes where the mistake was posted."
+   ],
+   "detail": [],
+   "next": [
+    "measurement",
+    "ai-quality"
+   ],
+   "link": "work/three-numbers.html"
   },
   {
    "id": "ai-quality",
@@ -1088,12 +1189,14 @@
     "Website tech",
     "How was this website made?",
     "Framework used for this site",
-    "Elevation map"
+    "Elevation map",
+    "Are the ski runs real?",
+    "Is that Snowbowl in the painting?"
    ],
    "answer": "Plain HTML, CSS and a little JavaScript, with no framework and no build step.",
    "points": [],
    "detail": [
-    "The contour map up top and the mountains above the footer are real: Camelback and the Phoenix Mountains, drawn from USGS elevation data. Press the ` key to warp to the starship."
+    "The contour map up top and the mountains above the footer are real: Camelback and the Phoenix Mountains, drawn from USGS elevation data. The homepage's last mountain is Snowbowl, above Flagstaff, with its ski runs and lifts where they really are. Press the ` key to warp to the starship."
    ],
    "next": [
     "starship",
