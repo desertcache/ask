@@ -220,7 +220,7 @@ He fixed the driver-level bugs teams lose weeks to: a browser-auth race that ope
 **Asks like:** What's the workforce platform? · Staffing tool? · Dashboards? · Erlang C? · Staffing · Service levels · SLA · Outsourced vendors
 **Answer:** One real-time view of queues, service levels and staffing across outsourced vendors.
 **Detail:**
-It runs on live Snowflake data with Erlang C staffing math, and an operations lead outside the team validated the numbers against the legacy system.
+It runs on live Snowflake data with Erlang C staffing math, and has been used by workforce and vendor-operations teams.
 A column-by-column parity check once caught a "fresher" table that would have silently pushed a metric to 100%, so it now runs before any table swap.
 **Next:** mapping-engine, data
 **Link:** #work
