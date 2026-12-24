@@ -2,7 +2,7 @@
 
 Every answer the box can show is in this file, and nothing else is. Sam reviewed and approved each one.
 Facts come only from Sam's public pages: the portfolio at https://desertcache.github.io/portfolio/, its
-two work samples, and the public CV.
+five work samples, and the public CV.
 
 Each entry: **Asks like** = sample phrasings the model matches a question against (the first one is
 also the entry's chip label). **Answer** = the lead the visitor sees first. **Detail** = what follows
@@ -17,7 +17,7 @@ answer points on the portfolio. Edit this file, then run `npm run build` to rege
 **Asks like:** Who is Sam? · Who is this? · Tell me about him · What does Sam do? · Give me the short version · Who is Sam Bates? · Introduce Sam · Summarize Sam in a sentence · What's Sam's story? · Overview of Sam
 **Answer:** Sam Bates is an AI Solutions Manager at DoorDash, based in Phoenix. He builds production AI for operations teams, leads the people who run it, and teaches organizations to adopt it.
 **Detail:**
-He built an AI support copilot that an outsourced support team now works live cases in, and he teaches AI workshops of 70 to 100+ people at a time, counting adoption rather than attendance. He merged 300+ pull requests in 2026, most of them built with AI coding agents.
+He built an AI support copilot that an outsourced support team now works live cases in, and he teaches AI workshops of 70 to 100+ people at a time, counting adoption rather than attendance. He merged 360 pull requests across 16 repositories in 2026, most of them built with AI coding agents.
 Before tech, he came up through operations and emergency medicine, where he led a 12-person crisis-response team as a volunteer EMT.
 **Next:** career-path, copilot
 **Link:** #top
@@ -85,10 +85,10 @@ His side projects live on this site: a walkable starship, an arcade where you ca
 ## B. Technical depth
 
 ### 9. can-he-code
-**Asks like:** Can he code? · Is he technical? · Does he write code himself? · Is he hands-on? · Does he actually build things? · Is he a programmer? · Software development skills · Does he write production code? · Coding ability · Developer?
+**Asks like:** Can he code? · Is he technical? · Does he write code himself? · Is he hands-on? · Does he actually build things? · Is he a programmer? · Software development skills · Does he write production code? · Coding ability · Developer? · How many pull requests has he merged?
 **Answer:** Yes. He writes production code: full-stack TypeScript apps, an AI copilot, and production Go in DoorDash's backend monorepo.
 **Detail:**
-He merged 300+ pull requests in 2026, most of them built with AI coding agents, and reviewed 379 from 37 people. He works in TypeScript, JavaScript, Go, Python and SQL.
+He merged 360 pull requests across 16 repositories in 2026, most of them built with AI coding agents, and reviewed 379 from 37 people. He works in TypeScript, JavaScript, Go, Python and SQL.
 **Next:** tech-stack, github
 **Link:** #about
 
@@ -96,7 +96,7 @@ He merged 300+ pull requests in 2026, most of them built with AI coding agents, 
 **Asks like:** Is he an engineer or a manager? · Is he a builder or a people manager? · Does he still code as a manager? · PM or engineer? · Individual contributor or manager? · IC? · Technical manager · Player-coach · Does he do code review?
 **Answer:** Both. His title is manager, and he still ships code.
 **Detail:**
-He merged 300+ of his own pull requests in 2026 and reviewed 379 from 37 people. He's also the consultative partner and primary PR approver for 5 builders, and he took the org's first outsourced support team live inside the AI workspace he built.
+He merged 360 of his own pull requests in 2026 and reviewed 379 from 37 people. He's also the consultative partner and primary PR approver for 5 builders, and he took the org's first outsourced support team live inside the AI workspace he built.
 **Next:** leadership, can-he-code
 **Link:** #about
 
@@ -135,10 +135,20 @@ Testing on the real playbook instead of a fixture exposed four defects, includin
 **Detail:**
 Big builds run as a fleet of agents in parallel lanes, merged only after a reviewer signs off on types, tests, real-GPU screenshots and a frame-time budget.
 Work he repeats becomes a skill, hooks handle what nobody should have to remember, and a mistake that shows up three times becomes a written rule. The core is open source as agent-os.
-**Next:** power-user, mcp
+**Next:** keeping-track, power-user
 **Link:** #build
 
-### 15. power-user
+### 15. keeping-track
+**Asks like:** How does he keep track of twenty AI sessions? · How does he manage so many agents at once? · Who watches the agents? · Running AI sessions in parallel · Coordinating AI agents · Agent orchestration · Multi-agent coordination · The session that watches the others
+**Answer:** By December 2026 he had about twenty AI coding sessions going, so he built one more whose whole job is to keep track of the others.
+**Detail:**
+It reads the others' reports, checks the live state for itself, and brings him decisions with a number on each. He answers by number, and it passes the answer along.
+It can't act for him: a hook stops it from sending, posting, merging or pushing, and he tested that in pairs: the coordinator gets stopped where a working session goes through. It isn't airtight, and he says so: a script can still get past it.
+He knows it saves the clicking. Whether it makes his decisions better, he hasn't measured.
+**Next:** claude-code, mcp
+**Link:** work/keeping-track.html
+
+### 16. power-user
 **Asks like:** What's the Claude Code power user thing? · Did Anthropic recognize him? · Top Claude Code user? · Anthropic card · Anthropic recognition · Top user
 **Answer:** In 2026, Anthropic's Claude Code team recognized him as one of Claude Code's top users.
 **Detail:**
@@ -146,7 +156,7 @@ Their card reads: "You're one of Claude Code's top users, and we wouldn't be her
 **Next:** claude-code, awards
 **Link:** #build
 
-### 16. mcp
+### 17. mcp
 **Asks like:** Does he know MCP? · Has he built MCP servers? · Model Context Protocol? · MCP tools · Tool servers for agents
 **Answer:** Yes. He uses MCP servers to give agents real tools instead of guesses, and builds the server when nothing fits.
 **Detail:**
@@ -154,7 +164,7 @@ That means a browser to test in, current library docs, and the data a task needs
 **Next:** claude-code, tech-stack
 **Link:** #build
 
-### 17. github
+### 18. github
 **Asks like:** Where's his code? · GitHub? · Open source? · Can I see his code? · Repositories · Public projects · Source code · Portfolio code
 **Answer:** His public work is on GitHub as @desertcache.
 **Detail:**
@@ -162,7 +172,7 @@ That includes agent-os, his Claude Code setup of hooks, skills, memory and a ses
 **Next:** side-projects, claude-code
 **Link:** https://github.com/desertcache
 
-### 18. data
+### 19. data
 **Asks like:** Does he know SQL? · Data skills? · Snowflake? · Analytics experience? · Analytics · Databases · Data engineering · Dashboards · Statistics · Data analysis
 **Answer:** Yes. He builds on Snowflake and SQL, from production data apps to the org's first cost model.
 **Detail:**
@@ -172,7 +182,7 @@ He built the org's first cost-per-task model on live warehouse data, and a workf
 
 ## C. Work at DoorDash
 
-### 19. copilot
+### 20. copilot
 **Asks like:** What's his best work? · What's the featured project? · Tell me about the AI copilot · What's he most proud of? · Flagship project · Support copilot · Most impressive work · Featured work
 **Answer:** An AI copilot for support agents who diagnose point-of-sale integration cases, answering from the same playbook they are graded on.
 **Detail:**
@@ -181,7 +191,7 @@ The copilot fetches live data with its own tools, an outsourced team took over a
 **Next:** rollout, rag
 **Link:** work/ai-copilot-rollout.html
 
-### 20. rollout
+### 21. rollout
 **Asks like:** How did he roll it out? · Tell me about the outsourced team · Forward deployed experience? · Deployment story? · Vendor onboarding · Going live · Pilot to production · Access problems · Training kit · Forward deployed
 **Answer:** The first outsourced team couldn't get in, and every failure looked like the same generic error, so he proved their access one layer at a time.
 **Detail:**
@@ -190,16 +200,25 @@ Training is generated from one source module, with a verifier that checks every 
 **Next:** copilot, hardest-problem
 **Link:** work/ai-copilot-rollout.html
 
-### 21. enablement
+### 22. enablement
 **Asks like:** Tell me about the AI training · How many people has he trained? · Workshops? · AI enablement? · Teaching? · Training program · Teaching AI · How many people trained · Sessions · Upskilling
 **Answer:** AI workshops of 70 to 100+ people at a time, with adoption counted instead of attendance.
 **Detail:**
 It started as a workshop for senior leaders at a leadership summit, built on a reusable four-step framework, and it won a Merchant Services Excellence Award. It grew into an org-wide series of 70 to 100+ people a session, each ending with something people keep using: a skill, a template or a shared team setup.
-When access turned out to be the real blocker, he split one session into four parts and started with five words: repository, branch, commit, pull request, merge. He also wrote the org's AI builder playbook.
-**Next:** non-technical, measurement
+When access turned out to be the real blocker, he split one session into four parts and started with five words: repository, branch, commit, pull request, merge. He also wrote the org's AI builder playbook, and in April 2026 DoorDash sent him to Mexico City to teach AI in person.
+**Next:** mexico-city, non-technical
 **Link:** work/ai-adoption-program.html
 
-### 22. api-migration
+### 23. mexico-city
+**Asks like:** Did he teach AI in Mexico City? · The workshop in Mexico City · Has he taught in another country? · Has he worked internationally? · Did DoorDash send him anywhere to teach? · Teaching abroad · Does he travel to train teams?
+**Answer:** In April 2026, DoorDash sent him to Mexico City to teach AI to the team there.
+**Detail:**
+He and a teammate ran a workshop for directors and managers. They talked for five minutes, then everyone spent the next fifty building an AI assistant of their own, and they finished by showing each other what they had made.
+The day after, he and a colleague sat down with the leaders there to talk about where AI in their work was heading.
+**Next:** enablement, non-technical
+**Link:** work/ai-adoption-program.html
+
+### 24. api-migration
 **Asks like:** Tell me about the API migration · Program management experience? · Business case? · Partner migration? · POS migration · API sunset · Revenue retention · Budget · Program management · Vendor pod
 **Answer:** A POS partner sunset its API with a large base of active stores still on it. He ran the 8-month program that kept nearly all of the at-risk revenue, under budget.
 **Detail:**
@@ -208,24 +227,24 @@ Escalations fell from daily to a few a week, and the training behind it won a Me
 **Next:** leadership, cost-model
 **Link:** #work
 
-### 23. mapping-engine
+### 25. mapping-engine
 **Asks like:** What's the mapping engine? · Full-stack product? · Snowflake app? · Spreadsheet replacement · Fastify · React and Snowflake app · Package owner
-**Answer:** He turned a multi-day spreadsheet workflow into a real-time product on React, Fastify and Snowflake, and he's its declared package owner.
+**Answer:** He turned a multi-day spreadsheet workflow into a real-time product on React, Fastify and Snowflake, and was its declared package owner.
 **Detail:**
-He fixed the driver-level bugs teams lose weeks to: a browser-auth race that opened multiple tabs, a callback that silently dropped the warehouse connection, and a silent row cap. It now lives inside the broader workforce platform.
-**Next:** workforce-platform, hardest-problem
+He fixed the driver-level bugs teams lose weeks to: a browser-auth race that opened multiple tabs, a callback that silently dropped the warehouse connection, and a silent row cap. It ran in production inside the broader workforce platform. In October 2026 another team took the problem on, so he parked it.
+**Next:** twelve-tools, hardest-problem
 **Link:** #work
 
-### 24. workforce-platform
+### 26. workforce-platform
 **Asks like:** What's the workforce platform? · Staffing tool? · Dashboards? · Erlang C? · Staffing · Service levels · SLA · Outsourced vendors
 **Answer:** One real-time view of queues, service levels and staffing across outsourced vendors.
 **Detail:**
-It runs on live Snowflake data with Erlang C staffing math, and has been used by workforce and vendor-operations teams.
+It runs on live Snowflake data with Erlang C staffing math, and has been used by workforce and vendor-operations teams. By late 2026 the need had moved, so he's winding it down.
 A column-by-column parity check once caught a "fresher" table that would have silently pushed a metric to 100%, so it now runs before any table swap.
-**Next:** mapping-engine, data
+**Next:** twelve-tools, mapping-engine
 **Link:** #work
 
-### 25. chatbot
+### 27. chatbot
 **Asks like:** Tell me about the chatbot · Prompt engineering? · How did he fix adoption? · AI agent he built? · Support bot · Answer format · Wall of text · Prompt redesign · Agent adoption
 **Answer:** He was tech lead on a production AI agent for merchant support specialists, and it had an adoption problem: "wall of text, then abandon."
 **Detail:**
@@ -233,24 +252,35 @@ He rebuilt the prompt around six fixed sections that lead with what to do next. 
 **Next:** ai-quality, copilot
 **Link:** #work
 
-### 26. cost-model
-**Asks like:** Cost-per-task model? · Financial modeling? · Does he do finance or business cases? · Cost per task · Support costs · Finance · Business modeling
+### 28. cost-model
+**Asks like:** Cost-per-task model? · Financial modeling? · Does he do finance or business cases? · Cost per task · Support costs · Finance · Business modeling · What happened to the cost model? · Who has the cost model now?
 **Answer:** The org's first model of what a unit of support work costs, in-house and at vendors, so automation gets judged against real money.
 **Detail:**
-It's built on live warehouse data, with a lineage tab that shows the exact query and a worked example, and it was validated with the senior director before becoming a dashboard with a weekly refresh.
-The inputs are compensation data, so only pre-aggregated figures leave the warehouse, small groups are suppressed, and each refresh has to reconcile before it publishes.
-**Next:** data, api-migration
+It was built on live warehouse data, with a lineage tab that shows the exact query and a worked example, and it was validated with the senior director before becoming a dashboard with a weekly refresh. It was signed off, used as the interim forecasting model, then handed to the finance team.
+The inputs are compensation data, so only pre-aggregated figures leave the warehouse, small groups are suppressed, and each refresh had to reconcile before it was published.
+**Next:** three-numbers, data
 **Link:** #work
 
-### 27. screenshots
+### 29. twelve-tools
+**Asks like:** What tools has he built? · How many tools did he build in 2026? · Everything he built at DoorDash · Which of his tools are still running? · Which tools did he hand off? · Which tools did he retire? · What is he winding down? · The full list of his tools
+**Answer:** Twelve internal tools he built were live at DoorDash in 2026. Eight are still running, he's handed two off, and he's winding down the other two because the need moved.
+**Highlights:**
+- Running: the case workspace, its copilot, playbook search, a playbook loader for another team's AI agent, a training-content finder in a pilot, and pilot scorekeeping, plus a first responder for a support channel and a morning exceptions report, each built with a teammate.
+- Handed off: guide publishing, and the cost model, which went to the finance team.
+- Winding down: the workforce dashboard, and account mapping, which another team took on.
+- He writes the spec and the checks, AI agents draft most of the code, and he tests it, releases it and runs it.
+**Next:** copilot, cost-model
+**Link:** work/twelve-tools.html
+
+### 30. screenshots
 **Asks like:** Can I see screenshots? · Why are there no screenshots? · Can I see the DoorDash code? · Demo of his work? · Pictures of his work · Internal tools · Confidential · Can I see it?
 **Answer:** His DoorDash work is internal, so the site shows it as schematics and case studies instead of screenshots.
 **Detail:**
-Two public write-ups go deeper: the AI copilot rollout and the AI adoption program. For things you can open yourself, try the Lab demos and his GitHub.
+Five public write-ups go deeper: the AI copilot rollout, the AI adoption program, the twelve tools he had live in 2026, three numbers he took back, and the session that keeps track of his other AI sessions. For things you can open yourself, try the Lab demos and his GitHub.
 **Next:** copilot, github
 **Link:** #work
 
-### 28. customers
+### 31. customers
 **Asks like:** Has he worked with customers? · Customer-facing experience? · Does he deal with clients? · Client work · External stakeholders · Has he run an implementation for someone outside his team?
 **Answer:** Yes. His customers have been merchants, point-of-sale partners and outsourced vendor teams, all outside DoorDash.
 **Highlights:**
@@ -262,7 +292,7 @@ Two public write-ups go deeper: the AI copilot rollout and the AI adoption progr
 
 ## D. Leadership and how he works
 
-### 29. leadership
+### 32. leadership
 **Asks like:** Does he manage people? · Leadership experience? · How many reports does he have? · Has he led teams? · Team lead · Led teams · People management · Mentoring
 **Answer:** He has led in three very different settings: as a partner to builders, by standing up outsourced support teams, and in emergency response.
 **Highlights:**
@@ -273,7 +303,7 @@ Two public write-ups go deeper: the AI copilot rollout and the AI adoption progr
 **Next:** engineer-or-manager, executives
 **Link:** none
 
-### 30. awards
+### 33. awards
 **Asks like:** Awards? · Recognition? · Achievements? · What has he won? · Honors · Recognition · Promotions
 **Answer:** Two Merchant Services Excellence Awards, three promotions in four years, and recognition from Anthropic's Claude Code team.
 **Highlights:**
@@ -283,7 +313,7 @@ Two public write-ups go deeper: the AI copilot rollout and the AI adoption progr
 **Next:** power-user, enablement
 **Link:** none
 
-### 31. how-he-works
+### 34. how-he-works
 **Asks like:** How does he work? · Work style? · Principles? · What's his approach? · Philosophy · Values · Working principles · Approach · Methodology
 **Answer:** Five rules he works by.
 **Highlights:**
@@ -294,7 +324,7 @@ Two public write-ups go deeper: the AI copilot rollout and the AI adoption progr
 **Next:** ai-quality, measurement
 **Link:** #about
 
-### 32. executives
+### 35. executives
 **Asks like:** Does he work with executives? · Stakeholder management? · Who comes to him? · Senior leadership · Directors · Executive stakeholders · Advisor · Influence
 **Answer:** Directors and senior engineers across the org come to him for AI tooling guidance.
 **Detail:**
@@ -302,7 +332,7 @@ New requests from adjacent orgs follow most of his workshops and live demos. He 
 **Next:** enablement, leadership
 **Link:** none
 
-### 33. hardest-problem
+### 36. hardest-problem
 **Asks like:** What's the hardest problem he's solved? · Biggest challenge? · Toughest bug? · Tell me about a time something went wrong · How does he debug? · Problem solving
 **Answer:** Getting the first outsourced team into the AI workspace, when every failure looked like the same generic error.
 **Detail:**
@@ -311,17 +341,28 @@ In data work he fixes problems at the driver level, like a browser-auth race tha
 **Next:** rollout, mapping-engine
 **Link:** work/ai-copilot-rollout.html
 
-### 34. measurement
+### 37. measurement
 **Asks like:** How does he measure success? · What metrics does he use? · How does he prove impact? · KPIs? · Does he track outcomes? · Results
 **Answer:** He measures the outcome, not the activity. DoorDash's numbers stay internal, so this is how each result is measured.
 **Highlights:**
 - Training counts who reaches each step, starting with the last access step, not who showed up.
 - The copilot's usage is tracked against the pre-pilot baseline, and he built the measurement that scored the outsourced team's pilot.
 - Retrieval changes are judged by displacement: rescue the misses without pushing down the answers that already worked.
-**Next:** ai-quality, enablement
+**Next:** three-numbers, ai-quality
 **Link:** work/ai-adoption-program.html
 
-### 35. ai-quality
+### 38. three-numbers
+**Asks like:** Has he ever had to take a number back? · What does he do when a metric turns out wrong? · Does he own his mistakes? · A mistake he made · A time his data was wrong · Correcting a report
+**Answer:** Three times in late 2026 the measurement was the thing that was broken, and people were already using the number. He took all three back.
+**Highlights:**
+- A cost dashboard's climb was partly his own doing: he'd priced the same list of people every week while people joined and left. Part of it was real, and he said so.
+- A quality check posted a great score because it had read only a slice of the week. He fixed it and posted the lower one.
+- A rule meant to send doubtful cases to a person had never fired in any case he checked. It took two fixes, and the pass rate dropped.
+- Now every check gets a case that should fail, and a correction goes where the mistake was posted.
+**Next:** measurement, ai-quality
+**Link:** work/three-numbers.html
+
+### 39. ai-quality
 **Asks like:** How does he evaluate AI? · How does he know the AI is accurate? · AI evals? · Evaluation · Testing AI systems · How does he test AI before it ships? · How does he test an AI agent? · How does he know a model change is safe to ship? · Does he build eval sets? · Held-out test questions · Eval harness
 **Answer:** He tests AI on real data, against gates it has to pass, not on demos.
 **Detail:**
@@ -330,7 +371,7 @@ This box works the same way: it has to hold its score on questions it never saw 
 **Next:** field-guide-evals, this-box
 **Link:** work/ai-copilot-rollout.html
 
-### 36. non-technical
+### 40. non-technical
 **Asks like:** Can he work with non-technical people? · Is he a good communicator? · Can he make technical topics simple for others? · Does he teach beginners? · Communication skills
 **Answer:** Yes. He teaches non-engineers to build with AI, in sessions of 70 to 100+ people.
 **Detail:**
@@ -339,7 +380,7 @@ When the first attendee hit a wall in the access flow, he fixed the path with sc
 **Next:** enablement, executives
 **Link:** work/ai-adoption-program.html
 
-### 37. pressure
+### 41. pressure
 **Asks like:** Has he handled escalations? · Incident response experience? · Can he work under pressure? · Crisis management? · High-pressure situations
 **Answer:** Yes. Pressure is where he started.
 **Detail:**
@@ -350,7 +391,7 @@ Before tech, he triaged on scene as a volunteer EMT and led a 12-person crisis-r
 
 ## E. The Lab and this site
 
-### 38. side-projects
+### 42. side-projects
 **Asks like:** What side projects has he built? · Side projects? · Personal projects? · What does he build for fun? · Local AI tools · Velvet · AI Radio
 **Answer:** Local-first AI tools and playable demos, mostly built with a fleet of AI coding agents.
 **Highlights:**
@@ -361,7 +402,7 @@ Before tech, he triaged on scene as a volunteer EMT and led a 12-person crisis-r
 **Next:** training-wheels, field-guide-evals
 **Link:** #lab
 
-### 39. starship
+### 43. starship
 **Asks like:** What's the starship? · Starship Explorer? · Three.js game? · Spaceship · Starship game · Three.js · Procedural generation
 **Answer:** A first-person walkable starship in Three.js with zero asset files: every panel, texture and planet outside the windows is generated at runtime.
 **Detail:**
@@ -369,7 +410,7 @@ He built it with a fleet of Claude Code agents he directed, gated by an automate
 **Next:** claude-code, arcade
 **Link:** starship.html
 
-### 40. orb
+### 44. orb
 **Asks like:** What's the orb? · Samantha UI? · What's the glowing sphere? · Samantha · Shader orb · GLSL · Her movie
 **Answer:** A Her-inspired soul orb: one GPU-displaced sphere with custom GLSL shaders, audio-reactive at 60fps.
 **Detail:**
@@ -377,7 +418,7 @@ It's the orb in this bar, built with React 19, Three.js and GLSL: it idles while
 **Next:** this-box, side-projects
 **Link:** https://github.com/desertcache/samantha-ui
 
-### 41. arcade
+### 45. arcade
 **Asks like:** What's the arcade? · Pac-Man? · Can I play a game? · Games · Pac-Man · Arcade games · Canvas games · Can I watch an AI play? · Four in a Row
 **Answer:** The Lab's arcade has four titles where you can watch an AI think: one plays a maze game and shows its reasoning, one plays you at Four in a Row and shows its search, a flock of UFOs learns to fly, and a lander teaches itself to touch down on a mesa.
 **Detail:**
@@ -386,7 +427,7 @@ The bar at the bottom of the page holds an orb you can wake and this box.
 **Next:** starship, claude-code
 **Link:** arcade.html
 
-### 42. hill-money-watch
+### 46. hill-money-watch
 **Asks like:** What's Hill Money Watch? · Congress stock trades? · The blog? · Congress trades · Politician trading · STOCK Act · Blog
 **Answer:** A Claude Code skill that sweeps congressional trading disclosures, writes a digest, and publishes it through a validation step that rejects anything that breaks the contract.
 **Detail:**
@@ -394,7 +435,7 @@ It reports the gap between trade and filing dates, and it never says in its own 
 **Next:** claude-code, hobbies
 **Link:** blog/index.html
 
-### 43. training-wheels
+### 47. training-wheels
 **Asks like:** What's training wheels? · Tell me about the training wheels plugin · How do you keep a beginner from force-pushing? · How does he stop an AI agent from running risky git commands? · Can a beginner make a first pull request with an AI agent safely? · What does the training wheels hook block? · A guard for git commands · First pull request plugin
 **Answer:** A Claude Code plugin for someone making their first pull request: a skill walks them through it in plain words, and a hook blocks the git commands that can't be undone.
 **Detail:**
@@ -402,7 +443,7 @@ The hook reads every shell command before the agent runs it, and git runs only f
 **Next:** non-technical, claude-code
 **Link:** https://github.com/desertcache/training-wheels
 
-### 44. field-guide-evals
+### 48. field-guide-evals
 **Asks like:** What are the field guide evals? · Tell me about the field guide eval harness · How did you evaluate the field guide answers? · How did he score the field guide answerers? · What's in the failure gallery? · What is the five-check rubric? · Eval harness on a made-up field guide · Fictional field guide
 **Answer:** An eval harness on a made-up field guide for trail volunteers: 40 held-out questions, a five-check rubric scored by code, and a gallery of what failed.
 **Detail:**
@@ -410,7 +451,7 @@ Two answerers each ran once on the held-out questions: one passed all five check
 **Next:** ai-quality, this-box
 **Link:** https://github.com/desertcache/field-guide-evals
 
-### 45. this-box
+### 49. this-box
 **Asks like:** How does this work? · Is this AI? · Is this Sam? · Is this ChatGPT? · Does my question get sent anywhere? · Is this a chatbot? · Privacy · Is this an AI model? · What model is this?
 **Answer:** A small AI model (about 4 MB) runs on your device and matches your question by meaning to answers Sam approved. It doesn't generate text, so it can't make anything up, and your question never leaves your browser.
 **Detail:**
@@ -419,15 +460,15 @@ On questions it never saw while being tuned, it puts the right answer first abou
 **Next:** orb, ai-quality
 **Link:** work/answer-finder.html
 
-### 46. this-site
-**Asks like:** How was this site built? · What's the site made with? · Is the map real? · Website tech · How was this website made? · Framework used for this site · Elevation map
+### 50. this-site
+**Asks like:** How was this site built? · What's the site made with? · Is the map real? · Website tech · How was this website made? · Framework used for this site · Elevation map · Are the ski runs real? · Is that Snowbowl in the painting?
 **Answer:** Plain HTML, CSS and a little JavaScript, with no framework and no build step.
 **Detail:**
-The contour map up top and the mountains above the footer are real: Camelback and the Phoenix Mountains, drawn from USGS elevation data. Press the ` key to warp to the starship.
+The contour map up top and the mountains above the footer are real: Camelback and the Phoenix Mountains, drawn from USGS elevation data. The homepage's last mountain is Snowbowl, above Flagstaff, with its ski runs and lifts where they really are. Press the ` key to warp to the starship.
 **Next:** starship, this-box
 **Link:** #top
 
-### 47. start-here
+### 51. start-here
 **Asks like:** Where should I start? · What should I look at first? · Give me the highlights · Quick tour of the site · Where do I begin on this site? · What's worth seeing here? · Show me the best stuff · I only have two minutes · What matters most here? · Best place to start · Walk me through this site · What shouldn't I miss? · Is there a recommended order? · Help me get oriented · What should I click first? · Greatest hits · Top three things to see · First time here
 **Answer:** If you only have a few minutes, see these three, in this order.
 **Highlights:**
@@ -439,37 +480,37 @@ The contour map up top and the mountains above the footer are real: Camelback an
 
 ## F. Contact and logistics
 
-### 48. contact
+### 52. contact
 **Asks like:** How do I contact him? · Email? · LinkedIn? · How do I reach Sam? · Reach out · Get in touch · Email address · Message him
 **Answer:** Email is fastest: batessambates@gmail.com. He's also on LinkedIn as samuel-b-343205133 and on GitHub as @desertcache.
 **Next:** resume, why-hire
 **Link:** #contact
 
-### 49. resume
+### 53. resume
 **Asks like:** Resume? · CV? · Can I download his resume? · Résumé PDF · Curriculum vitae
 **Answer:** His résumé is a PDF linked at the top and bottom of this page.
 **Next:** contact, career-path
 **Link:** Samuel_Bates_CV.pdf
 
-### 50. availability
+### 54. availability
 **Asks like:** Is he looking for a job? · Is he open to work? · Is he hiring? · Can we interview him? · Open to opportunities? · Job search · Hiring him · Recruiting · New job · Interested in roles
 **Answer:** That's a question for Sam directly: batessambates@gmail.com.
 **Next:** contact, why-hire
 **Link:** #contact
 
-### 51. salary
+### 55. salary
 **Asks like:** What's his salary? · Compensation expectations? · How much does he make? · Pay · Salary expectations · Money
 **Answer:** That's a conversation for Sam directly: batessambates@gmail.com.
 **Next:** contact, why-hire
 **Link:** #contact
 
-### 52. remote
+### 56. remote
 **Asks like:** Is he open to remote? · Would he move? · Would he relocate? · Can he work on-site? · Remote work · Hybrid · In-office · Relocate · Move for a job · Work location
 **Answer:** He's based in Phoenix. For anything about work arrangements, email Sam directly: batessambates@gmail.com.
 **Next:** contact, location
 **Link:** #contact
 
-### 53. why-hire
+### 57. why-hire
 **Asks like:** Why should I hire him? · What makes him different? · What's his edge? · Why him? · Strengths · Why him over others · Unique value · Selling points
 **Answer:** He builds production AI, takes it live with the people who use it, and teaches organizations to adopt it.
 **Detail:**
@@ -477,7 +518,7 @@ Most engineers don't have his path: every role he held ran the operations the ne
 **Next:** copilot, how-he-works
 **Link:** #featured
 
-### 54. personal
+### 58. personal
 **Asks like:** How old is he? · Is he married? · Politics? · Personal life? · Age · Married · Family · Religion · Girlfriend
 **Answer:** This box only answers questions about Sam's work. For anything else, reach out to him directly.
 **Next:** hobbies, contact
@@ -485,21 +526,21 @@ Most engineers don't have his path: every role he held ran the operations the ne
 
 ## G. Small talk
 
-### 55. greeting
+### 59. greeting
 **Kind:** chat
 **Asks like:** Hi · Hello · Hey · Hey there · Good morning · Good afternoon · Howdy · Yo
 **Answer:** Hi! I'm the little model behind this chat. Ask me anything about Sam's work: what he's built, how he leads, or how he got from the ER to production code.
 **Next:** who-is-sam, copilot
 **Link:** none
 
-### 56. how-are-you
+### 60. how-are-you
 **Kind:** chat
 **Asks like:** How are you? · How's it going? · What's up? · How are you doing today? · How's your day?
 **Answer:** Running at about 4 MB and under a millisecond a question, so honestly, great. What would you like to know about Sam?
 **Next:** who-is-sam, this-box
 **Link:** none
 
-### 57. capabilities
+### 61. capabilities
 **Kind:** chat
 **Asks like:** What can you do? · What do you know? · What can I ask you? · Help · What topics do you cover? · What should I ask?
 **Answer:** I know Sam's work inside out: his AI projects, his DoorDash programs, how he leads and builds with AI agents, his background, and the demos on this site.
@@ -508,7 +549,7 @@ What I don't know is everything else. No weather, no sports, no trivia, and I ne
 **Next:** copilot, career-path
 **Link:** none
 
-### 58. creator
+### 62. creator
 **Kind:** chat
 **Asks like:** Who built you? · Who made this bot? · Who programmed you? · Where did you come from?
 **Answer:** Sam built me with his fleet of AI coding agents, and every answer I can give is one he approved.
@@ -517,7 +558,7 @@ There's a build note in the Lab if you want the whole story: how the model was c
 **Next:** this-box, claude-code
 **Link:** work/answer-finder.html
 
-### 59. joke
+### 63. joke
 **Kind:** chat
 **Asks like:** Got any jokes? · Say something funny · Make me laugh · Joke please · Are you funny?
 **Answer:** I'd tell you one, but I can only say things Sam approved, and he's still workshopping the material.
@@ -526,7 +567,7 @@ Here's something fun instead: the arcade down in the Lab has an AI that plays yo
 **Next:** arcade, starship
 **Link:** arcade.html
 
-### 60. compliment
+### 64. compliment
 **Kind:** chat
 **Asks like:** This is cool · Impressive · Love it · Very cool · This is awesome · Wow · Well done
 **Answer:** Thank you! I'll pass that along.
@@ -535,14 +576,14 @@ If you want the story behind it, the starship and this bar both have build notes
 **Next:** starship, this-box
 **Link:** none
 
-### 61. thanks
+### 65. thanks
 **Kind:** chat
 **Asks like:** Thanks · Thank you · Appreciate it · Thanks a lot · Cheers · Helpful
 **Answer:** Anytime. If something here caught your eye, Sam's always happy to talk it through: batessambates@gmail.com.
 **Next:** contact, why-hire
 **Link:** none
 
-### 62. goodbye
+### 66. goodbye
 **Kind:** chat
 **Asks like:** Bye · Goodbye · See you · That's all · I'm done · Gotta go
 **Answer:** Thanks for stopping by. If you want to keep the conversation going, email Sam: batessambates@gmail.com.
