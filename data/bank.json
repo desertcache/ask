@@ -111,7 +111,8 @@
     "Healthcare experience",
     "Paramedic",
     "First responder",
-    "Scribe"
+    "Scribe",
+    "Volunteering with the fire department"
    ],
    "answer": "Yes. He was a volunteer EMT and Behavioral Health Team Lead with the Phoenix Fire Department.",
    "points": [],
@@ -1017,6 +1018,31 @@
     "field-guide-evals"
    ],
    "link": "#lab"
+  },
+  {
+   "id": "shelter",
+   "asks": [
+    "What did he do for the animal shelter?",
+    "Volunteering for a nonprofit",
+    "Nonprofit work",
+    "Pro bono projects",
+    "Sun Valley Animal Shelter",
+    "Has he built anything for a charity?",
+    "The shelter's intake form",
+    "Has he helped a small organization with AI?",
+    "Work outside DoorDash for someone else"
+   ],
+   "answer": "In early 2026 he spent 11 weeks volunteering for Sun Valley Animal Shelter in Glendale, and built it a tablet intake form and a new website.",
+   "points": [],
+   "detail": [
+    "He started by sitting down with the people who ran it. They found three problems and began with intake, where staff wrote every animal down on paper and then typed it all again. After watching the job on a screen share he rebuilt his first form, and it was running at the shelter a week later. In early testing with staff, it saved about 20 minutes per animal.",
+    "The shelter closed that March for lack of funding, and he put up its farewell page."
+   ],
+   "next": [
+    "how-he-works",
+    "emt"
+   ],
+   "link": "work/animal-shelter-intake.html"
   },
   {
    "id": "starship",
