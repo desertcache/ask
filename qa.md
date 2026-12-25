@@ -15,9 +15,9 @@ answer points on the portfolio. Edit this file, then run `npm run build` to rege
 
 ### 1. who-is-sam
 **Asks like:** Who is Sam? · Who is this? · Tell me about him · What does Sam do? · Give me the short version · Who is Sam Bates? · Introduce Sam · Summarize Sam in a sentence · What's Sam's story? · Overview of Sam
-**Answer:** Sam Bates is an AI Solutions Manager at DoorDash, based in Phoenix. He builds production AI for operations teams, leads the people who run it, and teaches organizations to adopt it.
+**Answer:** Sam Bates is an AI Solutions Manager at DoorDash, based in Phoenix. He builds production AI for operations teams, hands it to the teams who run it, and teaches organizations to adopt it.
 **Detail:**
-He built an AI support copilot that an outsourced support team now works live cases in, and he teaches AI workshops of 70 to 100+ people at a time, counting adoption rather than attendance. He merged 360 pull requests across 16 repositories in 2026, most of them built with AI coding agents.
+He built an AI support workspace that an outsourced support team now works live cases in, and he teaches AI workshops of 70 to 100+ people at a time, counting adoption rather than attendance. He merged 360 pull requests across 16 repositories in 2026, most of them built with AI coding agents.
 Before tech, he came up through operations and emergency medicine, where he led a 12-person crisis-response team as a volunteer EMT.
 **Next:** career-path, copilot
 **Link:** #top
@@ -115,7 +115,7 @@ He merged 360 of his own pull requests in 2026 and reviewed 379 from 37 people. 
 **Asks like:** What AI work has he done? · AI experience? · Has he shipped AI to production? · LLM experience? · Generative AI · Large language models · AI products he's shipped · LLM projects
 **Answer:** He ships production AI and gets people to actually use it.
 **Detail:**
-He built an AI copilot grounded in the support playbook, with cited sources, that an outsourced team now uses on live cases. He also rebuilt a production support chatbot so agents act on its answers instead of abandoning them.
+He built an AI copilot grounded in the support playbook, with cited sources, inside the workspace where an outsourced team works live cases. He also rebuilt a production support chatbot so agents act on its answers instead of abandoning them.
 He teaches AI workshops of 70 to 100+ people at a time, and Anthropic's Claude Code team recognized him as one of Claude Code's top users.
 **Next:** copilot, ai-quality
 **Link:** #featured
@@ -186,8 +186,8 @@ He built the org's first cost-per-task model on live warehouse data, and a workf
 **Asks like:** What's his best work? · What's the featured project? · Tell me about the AI copilot · What's he most proud of? · Flagship project · Support copilot · Most impressive work · Featured work
 **Answer:** An AI copilot for support agents who diagnose point-of-sale integration cases, answering from the same playbook they are graded on.
 **Detail:**
-It went from first prototype to internal pilot in 4 weeks. One workspace gathers a case's context from many internal systems, so agents stop hopping between tools.
-The copilot fetches live data with its own tools, an outsourced team took over a queue's full web volume inside it, and usage grew well past the pre-pilot baseline.
+One workspace gathers a case's context from many internal systems, so agents stop hopping between tools. It went from first prototype to internal pilot in 4 weeks, and the copilot came later that year.
+The copilot fetches live data with its own tools, an outsourced team took over a queue's full web volume inside the workspace, and usage grew well past the pre-pilot baseline.
 **Next:** rollout, rag
 **Link:** work/ai-copilot-rollout.html
 
@@ -282,7 +282,7 @@ Five public write-ups go deeper: the AI copilot rollout, the AI adoption program
 
 ### 31. customers
 **Asks like:** Has he worked with customers? · Customer-facing experience? · Does he deal with clients? · Client work · External stakeholders · Has he run an implementation for someone outside his team?
-**Answer:** Yes. His customers have been merchants, point-of-sale partners and outsourced vendor teams, all outside DoorDash.
+**Answer:** His customers have been merchants, point-of-sale partners and outsourced vendor teams, all outside DoorDash.
 **Highlights:**
 - Onboarded 9,000+ stores and ran partner discovery sessions to clear POS onboarding blockers.
 - Handled executive-level merchant escalations, 50+ cases a day.
@@ -481,7 +481,7 @@ The contour map up top and the mountains above the footer are real: Camelback an
 **Asks like:** Where should I start? · What should I look at first? · Give me the highlights · Quick tour of the site · Where do I begin on this site? · What's worth seeing here? · Show me the best stuff · I only have two minutes · What matters most here? · Best place to start · Walk me through this site · What shouldn't I miss? · Is there a recommended order? · Help me get oriented · What should I click first? · Greatest hits · Top three things to see · First time here
 **Answer:** If you only have a few minutes, see these three, in this order.
 **Highlights:**
-- The AI copilot he built, and the outsourced support team he took live on it. It's the featured program, right below the intro.
+- The AI support workspace he built, and the outsourced support team he took live on it. It's the featured program, right below the intro.
 - His AI enablement program: AI workshops of 70 to 100+ people at a time, with adoption counted instead of attendance.
 - This box: a model of about 4 MB that answers without generating anything. The Lab has its write-up.
 **Next:** copilot, enablement
@@ -579,7 +579,7 @@ Here's something fun instead: the arcade down in the Lab has an AI that plays yo
 ### 65. compliment
 **Kind:** chat
 **Asks like:** This is cool · Impressive · Love it · Very cool · This is awesome · Wow · Well done
-**Answer:** Thank you! I'll pass that along.
+**Answer:** Thank you! This box can't send messages, but Sam would like an email.
 **Detail:**
 If you want the story behind it, the starship and this bar both have build notes in the Lab, and Sam's always happy to talk shop: batessambates@gmail.com.
 **Next:** starship, this-box
