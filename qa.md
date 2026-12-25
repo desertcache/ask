@@ -48,7 +48,7 @@ He owns the AI support workspace's roadmap and access model, and he built the me
 **Link:** #about
 
 ### 5. emt
-**Asks like:** Was he an EMT? · Tell me about the fire department · What's the crisis team? · Medical background? · Firefighter? · Emergency medicine background · Healthcare experience · Paramedic · First responder · Scribe
+**Asks like:** Was he an EMT? · Tell me about the fire department · What's the crisis team? · Medical background? · Firefighter? · Emergency medicine background · Healthcare experience · Paramedic · First responder · Scribe · Volunteering with the fire department
 **Answer:** Yes. He was a volunteer EMT and Behavioral Health Team Lead with the Phoenix Fire Department.
 **Detail:**
 He led a 12-person crisis-response team, coordinating fire, medical and law-enforcement units on scene. Before that he was a master emergency medical scribe across four Banner Health emergency departments, including the Level I trauma centers at Banner Desert, where he also interviewed, hired and trained the new scribes.
@@ -402,7 +402,16 @@ Before tech, he triaged on scene as a volunteer EMT and led a 12-person crisis-r
 **Next:** training-wheels, field-guide-evals
 **Link:** #lab
 
-### 43. starship
+### 43. shelter
+**Asks like:** What did he do for the animal shelter? · Volunteering for a nonprofit · Nonprofit work · Pro bono projects · Sun Valley Animal Shelter · Has he built anything for a charity? · The shelter's intake form · Has he helped a small organization with AI? · Work outside DoorDash for someone else
+**Answer:** In early 2026 he spent 11 weeks volunteering for Sun Valley Animal Shelter in Glendale, and built it a tablet intake form and a new website.
+**Detail:**
+He started by sitting down with the people who ran it. They found three problems and began with intake, where staff wrote every animal down on paper and then typed it all again. After watching the job on a screen share he rebuilt his first form, and it was running at the shelter a week later. In early testing with staff, it saved about 20 minutes per animal.
+The shelter closed that March for lack of funding, and he put up its farewell page.
+**Next:** how-he-works, emt
+**Link:** work/animal-shelter-intake.html
+
+### 44. starship
 **Asks like:** What's the starship? · Starship Explorer? · Three.js game? · Spaceship · Starship game · Three.js · Procedural generation
 **Answer:** A first-person walkable starship in Three.js with zero asset files: every panel, texture and planet outside the windows is generated at runtime.
 **Detail:**
@@ -410,7 +419,7 @@ He built it with a fleet of Claude Code agents he directed, gated by an automate
 **Next:** claude-code, arcade
 **Link:** starship.html
 
-### 44. orb
+### 45. orb
 **Asks like:** What's the orb? · Samantha UI? · What's the glowing sphere? · Samantha · Shader orb · GLSL · Her movie
 **Answer:** A Her-inspired soul orb: one GPU-displaced sphere with custom GLSL shaders, audio-reactive at 60fps.
 **Detail:**
@@ -418,7 +427,7 @@ It's the orb in this bar, built with React 19, Three.js and GLSL: it idles while
 **Next:** this-box, side-projects
 **Link:** https://github.com/desertcache/samantha-ui
 
-### 45. arcade
+### 46. arcade
 **Asks like:** What's the arcade? · Pac-Man? · Can I play a game? · Games · Pac-Man · Arcade games · Canvas games · Can I watch an AI play? · Four in a Row
 **Answer:** The Lab's arcade has four titles where you can watch an AI think: one plays a maze game and shows its reasoning, one plays you at Four in a Row and shows its search, a flock of UFOs learns to fly, and a lander teaches itself to touch down on a mesa.
 **Detail:**
@@ -427,7 +436,7 @@ The bar at the bottom of the page holds an orb you can wake and this box.
 **Next:** starship, claude-code
 **Link:** arcade.html
 
-### 46. hill-money-watch
+### 47. hill-money-watch
 **Asks like:** What's Hill Money Watch? · Congress stock trades? · The blog? · Congress trades · Politician trading · STOCK Act · Blog
 **Answer:** A Claude Code skill that sweeps congressional trading disclosures, writes a digest, and publishes it through a validation step that rejects anything that breaks the contract.
 **Detail:**
@@ -435,7 +444,7 @@ It reports the gap between trade and filing dates, and it never says in its own 
 **Next:** claude-code, hobbies
 **Link:** blog/index.html
 
-### 47. training-wheels
+### 48. training-wheels
 **Asks like:** What's training wheels? · Tell me about the training wheels plugin · How do you keep a beginner from force-pushing? · How does he stop an AI agent from running risky git commands? · Can a beginner make a first pull request with an AI agent safely? · What does the training wheels hook block? · A guard for git commands · First pull request plugin
 **Answer:** A Claude Code plugin for someone making their first pull request: a skill walks them through it in plain words, and a hook blocks the git commands that can't be undone.
 **Detail:**
@@ -443,7 +452,7 @@ The hook reads every shell command before the agent runs it, and git runs only f
 **Next:** non-technical, claude-code
 **Link:** https://github.com/desertcache/training-wheels
 
-### 48. field-guide-evals
+### 49. field-guide-evals
 **Asks like:** What are the field guide evals? · Tell me about the field guide eval harness · How did you evaluate the field guide answers? · How did he score the field guide answerers? · What's in the failure gallery? · What is the five-check rubric? · Eval harness on a made-up field guide · Fictional field guide
 **Answer:** An eval harness on a made-up field guide for trail volunteers: 40 held-out questions, a five-check rubric scored by code, and a gallery of what failed.
 **Detail:**
@@ -451,7 +460,7 @@ Two answerers each ran once on the held-out questions: one passed all five check
 **Next:** ai-quality, this-box
 **Link:** https://github.com/desertcache/field-guide-evals
 
-### 49. this-box
+### 50. this-box
 **Asks like:** How does this work? · Is this AI? · Is this Sam? · Is this ChatGPT? · Does my question get sent anywhere? · Is this a chatbot? · Privacy · Is this an AI model? · What model is this?
 **Answer:** A small AI model (about 4 MB) runs on your device and matches your question by meaning to answers Sam approved. It doesn't generate text, so it can't make anything up, and your question never leaves your browser.
 **Detail:**
@@ -460,7 +469,7 @@ On questions it never saw while being tuned, it puts the right answer first abou
 **Next:** orb, ai-quality
 **Link:** work/answer-finder.html
 
-### 50. this-site
+### 51. this-site
 **Asks like:** How was this site built? · What's the site made with? · Is the map real? · Website tech · How was this website made? · Framework used for this site · Elevation map · Are the ski runs real? · Is that Snowbowl in the painting?
 **Answer:** Plain HTML, CSS and a little JavaScript, with no framework and no build step.
 **Detail:**
@@ -468,7 +477,7 @@ The contour map up top and the mountains above the footer are real: Camelback an
 **Next:** starship, this-box
 **Link:** #top
 
-### 51. start-here
+### 52. start-here
 **Asks like:** Where should I start? · What should I look at first? · Give me the highlights · Quick tour of the site · Where do I begin on this site? · What's worth seeing here? · Show me the best stuff · I only have two minutes · What matters most here? · Best place to start · Walk me through this site · What shouldn't I miss? · Is there a recommended order? · Help me get oriented · What should I click first? · Greatest hits · Top three things to see · First time here
 **Answer:** If you only have a few minutes, see these three, in this order.
 **Highlights:**
@@ -480,37 +489,37 @@ The contour map up top and the mountains above the footer are real: Camelback an
 
 ## F. Contact and logistics
 
-### 52. contact
+### 53. contact
 **Asks like:** How do I contact him? · Email? · LinkedIn? · How do I reach Sam? · Reach out · Get in touch · Email address · Message him
 **Answer:** Email is fastest: batessambates@gmail.com. He's also on LinkedIn as samuel-b-343205133 and on GitHub as @desertcache.
 **Next:** resume, why-hire
 **Link:** #contact
 
-### 53. resume
+### 54. resume
 **Asks like:** Resume? · CV? · Can I download his resume? · Résumé PDF · Curriculum vitae
 **Answer:** His résumé is a PDF linked at the top and bottom of this page.
 **Next:** contact, career-path
 **Link:** Samuel_Bates_CV.pdf
 
-### 54. availability
+### 55. availability
 **Asks like:** Is he looking for a job? · Is he open to work? · Is he hiring? · Can we interview him? · Open to opportunities? · Job search · Hiring him · Recruiting · New job · Interested in roles
 **Answer:** That's a question for Sam directly: batessambates@gmail.com.
 **Next:** contact, why-hire
 **Link:** #contact
 
-### 55. salary
+### 56. salary
 **Asks like:** What's his salary? · Compensation expectations? · How much does he make? · Pay · Salary expectations · Money
 **Answer:** That's a conversation for Sam directly: batessambates@gmail.com.
 **Next:** contact, why-hire
 **Link:** #contact
 
-### 56. remote
+### 57. remote
 **Asks like:** Is he open to remote? · Would he move? · Would he relocate? · Can he work on-site? · Remote work · Hybrid · In-office · Relocate · Move for a job · Work location
 **Answer:** He's based in Phoenix. For anything about work arrangements, email Sam directly: batessambates@gmail.com.
 **Next:** contact, location
 **Link:** #contact
 
-### 57. why-hire
+### 58. why-hire
 **Asks like:** Why should I hire him? · What makes him different? · What's his edge? · Why him? · Strengths · Why him over others · Unique value · Selling points
 **Answer:** He builds production AI, takes it live with the people who use it, and teaches organizations to adopt it.
 **Detail:**
@@ -518,7 +527,7 @@ Most engineers don't have his path: every role he held ran the operations the ne
 **Next:** copilot, how-he-works
 **Link:** #featured
 
-### 58. personal
+### 59. personal
 **Asks like:** How old is he? · Is he married? · Politics? · Personal life? · Age · Married · Family · Religion · Girlfriend
 **Answer:** This box only answers questions about Sam's work. For anything else, reach out to him directly.
 **Next:** hobbies, contact
@@ -526,21 +535,21 @@ Most engineers don't have his path: every role he held ran the operations the ne
 
 ## G. Small talk
 
-### 59. greeting
+### 60. greeting
 **Kind:** chat
 **Asks like:** Hi · Hello · Hey · Hey there · Good morning · Good afternoon · Howdy · Yo
 **Answer:** Hi! I'm the little model behind this chat. Ask me anything about Sam's work: what he's built, how he leads, or how he got from the ER to production code.
 **Next:** who-is-sam, copilot
 **Link:** none
 
-### 60. how-are-you
+### 61. how-are-you
 **Kind:** chat
 **Asks like:** How are you? · How's it going? · What's up? · How are you doing today? · How's your day?
 **Answer:** Running at about 4 MB and under a millisecond a question, so honestly, great. What would you like to know about Sam?
 **Next:** who-is-sam, this-box
 **Link:** none
 
-### 61. capabilities
+### 62. capabilities
 **Kind:** chat
 **Asks like:** What can you do? · What do you know? · What can I ask you? · Help · What topics do you cover? · What should I ask?
 **Answer:** I know Sam's work inside out: his AI projects, his DoorDash programs, how he leads and builds with AI agents, his background, and the demos on this site.
@@ -549,7 +558,7 @@ What I don't know is everything else. No weather, no sports, no trivia, and I ne
 **Next:** copilot, career-path
 **Link:** none
 
-### 62. creator
+### 63. creator
 **Kind:** chat
 **Asks like:** Who built you? · Who made this bot? · Who programmed you? · Where did you come from?
 **Answer:** Sam built me with his fleet of AI coding agents, and every answer I can give is one he approved.
@@ -558,7 +567,7 @@ There's a build note in the Lab if you want the whole story: how the model was c
 **Next:** this-box, claude-code
 **Link:** work/answer-finder.html
 
-### 63. joke
+### 64. joke
 **Kind:** chat
 **Asks like:** Got any jokes? · Say something funny · Make me laugh · Joke please · Are you funny?
 **Answer:** I'd tell you one, but I can only say things Sam approved, and he's still workshopping the material.
@@ -567,7 +576,7 @@ Here's something fun instead: the arcade down in the Lab has an AI that plays yo
 **Next:** arcade, starship
 **Link:** arcade.html
 
-### 64. compliment
+### 65. compliment
 **Kind:** chat
 **Asks like:** This is cool · Impressive · Love it · Very cool · This is awesome · Wow · Well done
 **Answer:** Thank you! I'll pass that along.
@@ -576,14 +585,14 @@ If you want the story behind it, the starship and this bar both have build notes
 **Next:** starship, this-box
 **Link:** none
 
-### 65. thanks
+### 66. thanks
 **Kind:** chat
 **Asks like:** Thanks · Thank you · Appreciate it · Thanks a lot · Cheers · Helpful
 **Answer:** Anytime. If something here caught your eye, Sam's always happy to talk it through: batessambates@gmail.com.
 **Next:** contact, why-hire
 **Link:** none
 
-### 66. goodbye
+### 67. goodbye
 **Kind:** chat
 **Asks like:** Bye · Goodbye · See you · That's all · I'm done · Gotta go
 **Answer:** Thanks for stopping by. If you want to keep the conversation going, email Sam: batessambates@gmail.com.
