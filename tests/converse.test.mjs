@@ -71,7 +71,7 @@ test('a follow-up gets the one line of the last answer that answers it', () => {
   assert.deepEqual(ids(c.turn('Tell me about the AI copilot')), ['copilot']);
   const t = c.turn('How long did it take to build?');
   assert.equal(t.kind, 'followup');
-  assert.deepEqual(t.parts[0].lines, ['It went from first prototype to internal pilot in 4 weeks.']);
+  assert.deepEqual(t.parts[0].lines, ['It went from first prototype to internal pilot in 4 weeks, and the copilot came later that year.']);
   assert.equal(t.parts[0].aside, null);
   assert.deepEqual(t.steps.slice(-2).map((s) => s.title), ['Read it as a follow-up', 'Picked the line that fits best']);
 });

@@ -14,10 +14,10 @@
     "What's Sam's story?",
     "Overview of Sam"
    ],
-   "answer": "Sam Bates is an AI Solutions Manager at DoorDash, based in Phoenix. He builds production AI for operations teams, leads the people who run it, and teaches organizations to adopt it.",
+   "answer": "Sam Bates is an AI Solutions Manager at DoorDash, based in Phoenix. He builds production AI for operations teams, hands it to the teams who run it, and teaches organizations to adopt it.",
    "points": [],
    "detail": [
-    "He built an AI support copilot that an outsourced support team now works live cases in, and he teaches AI workshops of 70 to 100+ people at a time, counting adoption rather than attendance. He merged 360 pull requests across 16 repositories in 2026, most of them built with AI coding agents.",
+    "He built an AI support workspace that an outsourced support team now works live cases in, and he teaches AI workshops of 70 to 100+ people at a time, counting adoption rather than attendance. He merged 360 pull requests across 16 repositories in 2026, most of them built with AI coding agents.",
     "Before tech, he came up through operations and emergency medicine, where he led a 12-person crisis-response team as a volunteer EMT."
    ],
    "next": [
@@ -292,7 +292,7 @@
    "answer": "He ships production AI and gets people to actually use it.",
    "points": [],
    "detail": [
-    "He built an AI copilot grounded in the support playbook, with cited sources, that an outsourced team now uses on live cases. He also rebuilt a production support chatbot so agents act on its answers instead of abandoning them.",
+    "He built an AI copilot grounded in the support playbook, with cited sources, inside the workspace where an outsourced team works live cases. He also rebuilt a production support chatbot so agents act on its answers instead of abandoning them.",
     "He teaches AI workshops of 70 to 100+ people at a time, and Anthropic's Claude Code team recognized him as one of Claude Code's top users."
    ],
    "next": [
@@ -479,8 +479,8 @@
    "answer": "An AI copilot for support agents who diagnose point-of-sale integration cases, answering from the same playbook they are graded on.",
    "points": [],
    "detail": [
-    "It went from first prototype to internal pilot in 4 weeks. One workspace gathers a case's context from many internal systems, so agents stop hopping between tools.",
-    "The copilot fetches live data with its own tools, an outsourced team took over a queue's full web volume inside it, and usage grew well past the pre-pilot baseline."
+    "One workspace gathers a case's context from many internal systems, so agents stop hopping between tools. It went from first prototype to internal pilot in 4 weeks, and the copilot came later that year.",
+    "The copilot fetches live data with its own tools, an outsourced team took over a queue's full web volume inside the workspace, and usage grew well past the pre-pilot baseline."
    ],
    "next": [
     "rollout",
@@ -743,7 +743,7 @@
     "External stakeholders",
     "Has he run an implementation for someone outside his team?"
    ],
-   "answer": "Yes. His customers have been merchants, point-of-sale partners and outsourced vendor teams, all outside DoorDash.",
+   "answer": "His customers have been merchants, point-of-sale partners and outsourced vendor teams, all outside DoorDash.",
    "points": [
     "Onboarded 9,000+ stores and ran partner discovery sessions to clear POS onboarding blockers.",
     "Handled executive-level merchant escalations, 50+ cases a day.",
@@ -1254,7 +1254,7 @@
    ],
    "answer": "If you only have a few minutes, see these three, in this order.",
    "points": [
-    "The AI copilot he built, and the outsourced support team he took live on it. It's the featured program, right below the intro.",
+    "The AI support workspace he built, and the outsourced support team he took live on it. It's the featured program, right below the intro.",
     "His AI enablement program: AI workshops of 70 to 100+ people at a time, with adoption counted instead of attendance.",
     "This box: a model of about 4 MB that answers without generating anything. The Lab has its write-up."
    ],
@@ -1530,7 +1530,7 @@
     "Wow",
     "Well done"
    ],
-   "answer": "Thank you! I'll pass that along.",
+   "answer": "Thank you! This box can't send messages, but Sam would like an email.",
    "points": [],
    "detail": [
     "If you want the story behind it, the starship and this bar both have build notes in the Lab, and Sam's always happy to talk shop: batessambates@gmail.com."
