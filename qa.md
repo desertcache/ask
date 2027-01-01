@@ -51,7 +51,7 @@ He owns the AI support workspace's roadmap and access model, and he built the me
 **Asks like:** Was he an EMT? · Tell me about the fire department · What's the crisis team? · Medical background? · Firefighter? · Emergency medicine background · Healthcare experience · Paramedic · First responder · Scribe · Volunteering with the fire department
 **Answer:** Yes. He was a volunteer EMT and Behavioral Health Team Lead with the Phoenix Fire Department.
 **Detail:**
-He led a 12-person crisis-response team, coordinating fire, medical and law-enforcement units on scene. Before that he was a master emergency medical scribe across four Banner Health emergency departments, including the Level I trauma centers at Banner Desert, where he also interviewed, hired and trained the new scribes.
+He led a 12-person crisis-response team, coordinating fire, medical and law-enforcement units on scene. In the same years he was a master emergency medical scribe across four Banner Health emergency departments, including the Level I trauma centers at Banner Desert, where he also interviewed, hired and trained the new scribes.
 **Next:** career-path, pressure
 **Link:** none
 
@@ -205,7 +205,7 @@ Training is generated from one source module, with a verifier that checks every 
 **Answer:** AI workshops of 70 to 100+ people at a time, with adoption counted instead of attendance.
 **Detail:**
 It started as a workshop for senior leaders at a leadership summit, built on a reusable four-step framework, and it won a Merchant Services Excellence Award. It grew into an org-wide series of 70 to 100+ people a session, each ending with something people keep using: a skill, a template or a shared team setup.
-When access turned out to be the real blocker, he split one session into four parts and started with five words: repository, branch, commit, pull request, merge. He also wrote the org's AI builder playbook, and in April 2026 DoorDash sent him to Mexico City to teach AI in person.
+When access turned out to be the real blocker, he turned one session into a four-part plan and started with five words: repository, branch, commit, pull request, merge. He also wrote the org's AI builder playbook, and in April 2026 DoorDash sent him to Mexico City to teach AI in person.
 **Next:** mexico-city, non-technical
 **Link:** work/ai-adoption-program.html
 
@@ -328,7 +328,7 @@ Five public write-ups go deeper: the AI copilot rollout, the AI adoption program
 **Asks like:** Does he work with executives? · Stakeholder management? · Who comes to him? · Senior leadership · Directors · Executive stakeholders · Advisor · Influence
 **Answer:** Directors and senior engineers across the org come to him for AI tooling guidance.
 **Detail:**
-New requests from adjacent orgs follow most of his workshops and live demos. He built the AI workshop for senior leaders at an org leadership summit, and his cost model was validated with the senior director.
+New requests from adjacent orgs follow most of his workshops and live demos. He co-designed the AI workshop for senior leaders at an org leadership summit, and his cost model was validated with the senior director.
 **Next:** enablement, leadership
 **Link:** none
 

@@ -67,7 +67,7 @@ the portfolio doesn't already say.
 
 ## Evaluation (2026-10-04)
 
-Two held-out question sets, both written before the runs they score:
+Three held-out question sets, each written before the runs it scores:
 `eval/questions.json` (88 in-scope + 15 off-topic), `eval/questions-v2.json` (66 + 10) and
 `eval/questions-v3.json` (58 + 10, written for bank v2 before its final edits were scored: the number
 to quote). On v3 the shipped bank puts the right answer first 47/58 (81%), in the top 3 54/58 (93%),
